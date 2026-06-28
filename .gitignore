@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment secrets
+.env
+
+# Database
+# Keep commented if shipping seeded demo DB
+# freightflow.db
+
+# Uploads
+app/static/complaint_evidence/
+
+# Logs
+*.log
+
+# Generated audit reports
+*_AUDIT*.md
+*_UPDATE*.md
+BUTTON_LEVEL_REPAIR_AUDIT_2026-06-25.md
+CONTEXT_LOGIC_FIX_AUDIT_2026-06-28.md
+DOCUMENT_LOADING_VIEWING_AUDIT_2026-06-25.md
+E2E_PERMISSION_AUDIT_2026-06-25.md
+FINAL_DEEP_AUDIT_2026-06-27.md
+FINAL_USER_SIMULATION_AUDIT_2026-06-27.md
+SHIPPER_BUTTON_FIX_AUDIT_2026-06-28.md
+SUPPLIER_12_HOUR_SLA_UPDATE_2026-06-28.md
+TARGETED_BUTTON_FIX_AUDIT_2026-06-28.md
+
+# Ghost directory
+{app/
+
+# OS files
+.DS_Store
+Thumbs.db
